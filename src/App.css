@@ -1,0 +1,33 @@
+/* Custom glass effect for the signup card */
+.glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Premium input focus state */
+.garage-input {
+  @apply w-full px-4 py-3.5 rounded-xl bg-slate-50 border border-slate-200 
+         focus:ring-2 focus:ring-blue-500 focus:bg-white outline-none 
+         transition-all placeholder:text-slate-400;
+}
+
+/* Button hover lift effect */
+.btn-primary {
+  @apply w-full bg-blue-600 hover:bg-blue-700 hover:-translate-y-0.5
+         active:translate-y-0 disabled:bg-slate-400 text-white font-bold 
+         py-4 rounded-xl shadow-xl shadow-blue-200 transition-all 
+         flex items-center justify-center gap-2;
+}
+
+/* Floating animation for the hero image/icon */
+.floating {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0px); }
+}
